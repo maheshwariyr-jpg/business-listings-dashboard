@@ -1,0 +1,28 @@
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node and build output
+node_modules/
+dist/
+*.log
+
+# Raw OpenStreetMap downloads and not-yet-reviewed collection output
+data/raw/
+*.osm.pbf
+data/osm_listings.csv
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+data/sample_listings.csv
